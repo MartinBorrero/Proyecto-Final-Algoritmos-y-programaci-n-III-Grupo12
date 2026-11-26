@@ -1,0 +1,9 @@
+streamlit>=1.32
+scikit-learn==1.6.1
+numpy==2.4.6
+scikit-image==0.25.2
+joblib==1.6.0
+tensorflow==2.21.0
+opencv-python-headless
+pillow
+pandas
